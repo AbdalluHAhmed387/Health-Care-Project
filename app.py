@@ -12,7 +12,7 @@ try:
 except:
     HAVE_GENAI = False
 
-GENAI_API_KEY = os.getenv("GENAI_API_KEY", "AIzaSyCK68wrJ2PZCtkryz7KDcv7GdLYt0lHbHU")
+GENAI_API_KEY = os.getenv("GENAI_API_KEY")
 if GENAI_API_KEY and HAVE_GENAI:
     try:
         client = genai.Client(api_key=GENAI_API_KEY)
